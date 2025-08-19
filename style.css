@@ -1,0 +1,92 @@
+body {
+  font-family: 'Segoe Script', cursive, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff8f0;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+  background-color: #fdf6f0;
+}
+
+header .brand span {
+  font-size: 0.8em;
+  color: #999;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #d14;
+}
+
+.header-right button, .header-right select {
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+.hero img, .wide-image img {
+  width: 100%;
+  display: block;
+}
+
+.vertical-carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding: 20px 50px;
+}
+
+.vertical-carousel img {
+  height: 400px;
+}
+
+.products {
+  padding: 50px;
+  text-align: center;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.product-card {
+  border: 1px solid #eee;
+  padding: 10px;
+  width: 250px;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  background: #f5f0eb;
+  padding: 30px 50px;
+  margin-top: 50px;
+}
+
+footer .qa, footer .footer-info {
+  margin-bottom: 20px;
+}
